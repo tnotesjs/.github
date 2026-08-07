@@ -10,6 +10,7 @@
 | [TNotes.canvas][] | canvas 笔记 |
 | [TNotes.chrome][] | chrome 笔记 |
 | [TNotes.cooking][] | 做饭笔记 |
+| [TNotes.docs][] | TNotes 说明文档 |
 | [TNotes.egg][] | Egg.js 笔记 |
 | [TNotes.electron][] | Electron 笔记 |
 | [TNotes.en-notes][] | 英语笔记 |
@@ -17,7 +18,6 @@
 | [TNotes.footprints][] | 个人足迹 |
 | [TNotes.git-notes][] | Git 笔记 |
 | [TNotes.github][] | GitHub 笔记 |
-| [TNotes.introduction][] | TNotes 简介 |
 | [TNotes.javascript][] | JavaScript 笔记 |
 | [TNotes.leetcode][] | LeetCode 笔记 |
 | [TNotes.markdown][] | Markdown 笔记 |
@@ -45,6 +45,7 @@
 [TNotes.canvas]: https://tnotesjs.github.io/TNotes.canvas/README
 [TNotes.chrome]: https://tnotesjs.github.io/TNotes.chrome/README
 [TNotes.cooking]: https://tnotesjs.github.io/TNotes.cooking/README
+[TNotes.docs]: https://tnotesjs.github.io/TNotes.docs/README
 [TNotes.egg]: https://tnotesjs.github.io/TNotes.egg/README
 [TNotes.electron]: https://tnotesjs.github.io/TNotes.electron/README
 [TNotes.en-notes]: https://tnotesjs.github.io/TNotes.en-notes/README
@@ -52,7 +53,6 @@
 [TNotes.footprints]: https://tnotesjs.github.io/TNotes.footprints/README
 [TNotes.git-notes]: https://tnotesjs.github.io/TNotes.git-notes/README
 [TNotes.github]: https://tnotesjs.github.io/TNotes.github/README
-[TNotes.introduction]: https://tnotesjs.github.io/TNotes.introduction/README
 [TNotes.javascript]: https://tnotesjs.github.io/TNotes.javascript/README
 [TNotes.leetcode]: https://tnotesjs.github.io/TNotes.leetcode/README
 [TNotes.markdown]: https://tnotesjs.github.io/TNotes.markdown/README
