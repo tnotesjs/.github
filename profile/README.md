@@ -1,6 +1,10 @@
 # 欢迎来到 tnotesjs
 
-[TNotes][] 是一个基于 [vitepress][] 搭建的开源知识库管理工具，创建于 `2024.08.28`，截止目前 `2026` 已维护一年多时间，笔记管理的核心逻辑封装在了 NPM 包 [@tnotesjs/core][] 中，希望分享的内容对你有所帮助！
+[TNotes][] 是一个开源知识库管理工具，创建于 `2024.08.28`，截止目前 `2026` 已维护一年多时间。
+
+[TNotes Desk][] 是该项目的桌面端应用，主要用于管理 TNotes 知识库下的笔记，目前还在持续开发中。
+
+下面是 TNotes 中的一些开源知识库部署后的访问连接，相关知识库源码也开源在了当前 tnotesjs 组织下，如有需要可自行获取，希望分享的内容对你有所帮助！
 
 | 知识库 | 简介 |
 | --- | --- |
@@ -28,10 +32,12 @@
 | [TNotes.python][] | Python 笔记 |
 | [TNotes.react][] | React 笔记 |
 | [TNotes.redis][] | Redis 笔记 |
+| [TNotes.rust][] | Rust 笔记 |
 | [TNotes.sql][] | SQL 笔记 |
 | [TNotes.svg][] | SVG 笔记 |
 | [TNotes.typescript][] | TypeScript 笔记 |
 | [TNotes.vite][] | Vite 笔记 |
+| [TNotes.vitest][] | Vitest 笔记 |
 | [TNotes.vitepress][] | VitePress 笔记 |
 | [TNotes.vscode][] | VSCode 笔记 |
 | [TNotes.vue][] | Vue 笔记 |
@@ -40,39 +46,40 @@
 <!-- tnotesjs repos link -->
 
 [TNotes]: https://tnotesjs.github.io/TNotes/
-[TNotes.algorithms]: https://tnotesjs.github.io/TNotes.algorithms/README
-[TNotes.c]: https://tnotesjs.github.io/TNotes.c/README
-[TNotes.canvas]: https://tnotesjs.github.io/TNotes.canvas/README
-[TNotes.chrome]: https://tnotesjs.github.io/TNotes.chrome/README
-[TNotes.cooking]: https://tnotesjs.github.io/TNotes.cooking/README
-[TNotes.docs]: https://tnotesjs.github.io/TNotes.docs/README
-[TNotes.egg]: https://tnotesjs.github.io/TNotes.egg/README
-[TNotes.electron]: https://tnotesjs.github.io/TNotes.electron/README
-[TNotes.en-notes]: https://tnotesjs.github.io/TNotes.en-notes/README
+[TNotes.algorithms]: https://tnotesjs.github.io/TNotes.algorithms/
+[TNotes.c]: https://tnotesjs.github.io/TNotes.c/
+[TNotes.canvas]: https://tnotesjs.github.io/TNotes.canvas/
+[TNotes.chrome]: https://tnotesjs.github.io/TNotes.chrome/
+[TNotes.cooking]: https://tnotesjs.github.io/TNotes.cooking/
+[TNotes.docs]: https://tnotesjs.github.io/TNotes.docs/
+[TNotes.egg]: https://tnotesjs.github.io/TNotes.egg/
+[TNotes.electron]: https://tnotesjs.github.io/TNotes.electron/
+[TNotes.en-notes]: https://tnotesjs.github.io/TNotes.en-notes/
 [TNotes.en-words]: https://github.com/tnotesjs/TNotes.en-words
-[TNotes.footprints]: https://tnotesjs.github.io/TNotes.footprints/README
-[TNotes.git-notes]: https://tnotesjs.github.io/TNotes.git-notes/README
-[TNotes.github]: https://tnotesjs.github.io/TNotes.github/README
-[TNotes.javascript]: https://tnotesjs.github.io/TNotes.javascript/README
-[TNotes.leetcode]: https://tnotesjs.github.io/TNotes.leetcode/README
-[TNotes.markdown]: https://tnotesjs.github.io/TNotes.markdown/README
-[TNotes.miniprogram]: https://tnotesjs.github.io/TNotes.miniprogram/README
-[TNotes.network]: https://tnotesjs.github.io/TNotes.network/README
-[TNotes.nodejs]: https://tnotesjs.github.io/TNotes.nodejs/README
-[TNotes.notes]: https://tnotesjs.github.io/TNotes.notes/README
-[TNotes.python]: https://tnotesjs.github.io/TNotes.python/README
-[TNotes.react]: https://tnotesjs.github.io/TNotes.react/README
-[TNotes.redis]: https://tnotesjs.github.io/TNotes.redis/README
-[TNotes.sql]: https://tnotesjs.github.io/TNotes.sql/README
-[TNotes.svg]: https://tnotesjs.github.io/TNotes.svg/README
-[TNotes.typescript]: https://tnotesjs.github.io/TNotes.typescript/README
-[TNotes.vite]: https://tnotesjs.github.io/TNotes.vite/README
-[TNotes.vitepress]: https://tnotesjs.github.io/TNotes.vitepress/README
-[TNotes.vscode]: https://tnotesjs.github.io/TNotes.vscode/README
-[TNotes.vue]: https://tnotesjs.github.io/TNotes.vue/README
-[TNotes.webpack]: https://tnotesjs.github.io/TNotes.webpack/README
+[TNotes.footprints]: https://tnotesjs.github.io/TNotes.footprints/
+[TNotes.git-notes]: https://tnotesjs.github.io/TNotes.git-notes/
+[TNotes.github]: https://tnotesjs.github.io/TNotes.github/
+[TNotes.javascript]: https://tnotesjs.github.io/TNotes.javascript/
+[TNotes.leetcode]: https://tnotesjs.github.io/TNotes.leetcode/
+[TNotes.markdown]: https://tnotesjs.github.io/TNotes.markdown/
+[TNotes.miniprogram]: https://tnotesjs.github.io/TNotes.miniprogram/
+[TNotes.network]: https://tnotesjs.github.io/TNotes.network/
+[TNotes.nodejs]: https://tnotesjs.github.io/TNotes.nodejs/
+[TNotes.notes]: https://tnotesjs.github.io/TNotes.notes/
+[TNotes.python]: https://tnotesjs.github.io/TNotes.python/
+[TNotes.react]: https://tnotesjs.github.io/TNotes.react/
+[TNotes.redis]: https://tnotesjs.github.io/TNotes.redis/
+[TNotes.rust]: https://tnotesjs.github.io/TNotes.rust/
+[TNotes.sql]: https://tnotesjs.github.io/TNotes.sql/
+[TNotes.svg]: https://tnotesjs.github.io/TNotes.svg/
+[TNotes.typescript]: https://tnotesjs.github.io/TNotes.typescript/
+[TNotes.vite]: https://tnotesjs.github.io/TNotes.vite/
+[TNotes.vitest]: https://tnotesjs.github.io/TNotes.vitest/
+[TNotes.vitepress]: https://tnotesjs.github.io/TNotes.vitepress/
+[TNotes.vscode]: https://tnotesjs.github.io/TNotes.vscode/
+[TNotes.vue]: https://tnotesjs.github.io/TNotes.vue/
+[TNotes.webpack]: https://tnotesjs.github.io/TNotes.webpack/
 
 <!-- others link -->
 
-[vitepress]: https://vitepress.dev/
-[@tnotesjs/core]: https://github.com/tnotesjs/core
+[TNotes Desk]: https://github.com/tnotesjs/tnotesjs/releases
