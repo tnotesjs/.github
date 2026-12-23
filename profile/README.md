@@ -8,6 +8,7 @@
 
 | 知识库 | 简介 |
 | --- | --- |
+| [en-words][] | 英语单词词库 |
 | [TNotes][] | TNotes 的根知识库，集成所有子库目录信息，提供知识库快速导航功能。 |
 | [TNotes.algorithms][] | 算法笔记 |
 | [TNotes.c][] | C 语言笔记 |
@@ -18,7 +19,6 @@
 | [TNotes.egg][] | Egg.js 笔记 |
 | [TNotes.electron][] | Electron 笔记 |
 | [TNotes.en-notes][] | 英语笔记 |
-| [TNotes.en-words][] | 英语单词词库 |
 | [TNotes.footprints][] | 个人足迹 |
 | [TNotes.git-notes][] | Git 笔记 |
 | [TNotes.github][] | GitHub 笔记 |
@@ -45,6 +45,7 @@
 
 <!-- tnotesjs repos link -->
 
+[en-words]: https://github.com/tnotesjs/en-words
 [TNotes]: https://tnotesjs.github.io/TNotes/
 [TNotes.algorithms]: https://tnotesjs.github.io/TNotes.algorithms/
 [TNotes.c]: https://tnotesjs.github.io/TNotes.c/
@@ -55,7 +56,6 @@
 [TNotes.egg]: https://tnotesjs.github.io/TNotes.egg/
 [TNotes.electron]: https://tnotesjs.github.io/TNotes.electron/
 [TNotes.en-notes]: https://tnotesjs.github.io/TNotes.en-notes/
-[TNotes.en-words]: https://github.com/tnotesjs/TNotes.en-words
 [TNotes.footprints]: https://tnotesjs.github.io/TNotes.footprints/
 [TNotes.git-notes]: https://tnotesjs.github.io/TNotes.git-notes/
 [TNotes.github]: https://tnotesjs.github.io/TNotes.github/
